@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a security vulnerability
+    url: https://github.com/kelceyp-mcp-servers/caw-feedback/blob/main/SECURITY.md
+    about: Please do not file security issues publicly. See SECURITY.md for how to disclose privately.

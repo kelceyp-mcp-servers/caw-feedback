@@ -1,0 +1,40 @@
+name: Feature request
+description: Suggest a new feature or improvement for CAW.
+title: "[Feature]: "
+labels: ["feature-request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for suggesting an improvement to CAW.
+
+        Issues on this repo are public — please avoid including secrets, tokens, or file paths that reveal your username or machine name.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What problem are you trying to solve? Describe the situation and why it matters to you.
+      placeholder: When I try to …, I end up having to …
+    validations:
+      required: true
+  - type: textarea
+    id: proposed-solution
+    attributes:
+      label: Proposed solution
+      description: What would you like CAW to do?
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: What workarounds, other tools, or alternative designs have you tried or thought about? Why do they fall short?
+    validations:
+      required: true
+  - type: textarea
+    id: additional
+    attributes:
+      label: Additional context (optional)
+      description: Anything else that would help us evaluate the request (mockups, links, related issues).
+    validations:
+      required: false

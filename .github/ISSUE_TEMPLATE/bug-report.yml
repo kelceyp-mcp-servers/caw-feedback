@@ -1,0 +1,65 @@
+name: Bug report
+description: Report something in CAW that isn't working as expected.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to file a bug report.
+
+        **Issues on this repo are public.** Before you submit:
+
+        - Redact file paths that reveal your username or machine name (e.g. replace `/Users/alice/…` or `C:\Users\alice\…` with `~/…` or `<HOME>/…`).
+        - Do not paste secrets, API keys, tokens, or passwords. Replace them with a placeholder like `<REDACTED>`.
+        - Screenshots may contain the above too — check them before uploading.
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce
+      description: What did you do, in order, that led to the bug?
+      placeholder: |
+        1. Open …
+        2. Click …
+        3. …
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behaviour
+      description: What did you expect to happen?
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behaviour
+      description: What actually happened? Include any error messages (with secrets redacted).
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: CAW version
+      description: The version of CAW you were running when you hit the bug. This is shown in the About page header.
+      placeholder: e.g. 1.4.2
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment (optional)
+      description: OS, browser, and anything else that might be relevant.
+      placeholder: |
+        - OS: macOS 15.1
+        - Browser: Chrome 130
+    validations:
+      required: false
+  - type: textarea
+    id: additional
+    attributes:
+      label: Additional context (optional)
+      description: Anything else that would help us understand the problem.
+    validations:
+      required: false
